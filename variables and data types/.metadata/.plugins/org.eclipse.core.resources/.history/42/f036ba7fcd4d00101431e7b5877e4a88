@@ -1,0 +1,15 @@
+package variables;
+
+public class Variables_and_data_types {
+
+	public static void main(String[] args) {
+		
+		int a =100;
+		System.out.println(a);
+		
+		var b = 100;
+		System.out.println(b);
+
+	}
+
+}

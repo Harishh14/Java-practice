@@ -1,0 +1,15 @@
+package oops;
+
+public class waystostoremain {
+
+	public static void main(String[] args) {
+
+		waystostore st = new waystostore();
+		
+		//using object referce method as basic
+		st.sid=101;
+		st.display();
+		//second approach
+	}
+
+}

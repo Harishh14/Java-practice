@@ -1,0 +1,23 @@
+package oops;
+
+public class constvolume {
+	double width , height,length
+	constvolume{
+		
+		width=height=length=0;
+				
+		
+	}
+	
+	double volume() {
+		return(width*height*length);
+	}
+	
+	public static void main(String[] args) {
+			
+		constvolume vol = new constvolume();
+		vol.volume();
+
+	}
+
+}
